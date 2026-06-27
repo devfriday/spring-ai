@@ -1,0 +1,72 @@
+{
+  "info": {
+    "_postman_id": "spring-ai-mcp-collection",
+    "name": "Spring AI MCP Server",
+    "description": "REST API endpoints for Spring AI MCP Server",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "1"
+  },
+  "item": [
+    {
+      "name": "Chat",
+      "item": [
+        {
+          "name": "Send Message",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Hello, Spring AI!\",\n  \"model\": null,\n  \"temperature\": null,\n  \"maxTokens\": null\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/chat",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "chat"
+              ]
+            },
+            "description": "Send a chat message to the AI"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "health"
+              ]
+            },
+            "description": "Check server health status"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

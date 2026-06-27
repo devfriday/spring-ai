@@ -27,8 +27,23 @@ Requires Java 21. No API keys required for local development — runs in demo mo
 - **Adding MCP tools**: Add `@Tool` methods to `McpToolService`; they auto-register as MCP tools
 - **Adding API endpoints**: Create a controller in `controller/`, inject the relevant service
 
+## Postman Integration
+
+REST API endpoints are exposed via Postman collection in `postman/spring-ai.postman_collection.json`. The collection auto-updates when controller files change:
+
+- **Claude Code Hook** — automatic updates when editing controllers (`.claude/settings.json`)
+- **Git Pre-Commit Hook** — auto-updates before each commit (`.git/hooks/pre-commit`)
+- **Manual Update** — run `scripts/update-postman-collection.ps1` (Windows) or `.py` (Unix)
+
+See [postman/README.md](postman/README.md) for import instructions.
+
 ## Key Dependencies
 
 - `spring-ai-core` — Spring AI framework for tools and MCP
 - `spring-ai-starter-mcp-server-webmvc` — MCP server over SSE (WebMVC transport)
 - Spring AI version `1.0.0`
+
+<!-- SPECKIT START -->
+For additional context about technologies to be used, project structure,
+shell commands, and other important information, read the current plan
+<!-- SPECKIT END -->

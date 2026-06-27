@@ -16,6 +16,9 @@ management:
       exposure:
         include: health,info,metrics
 
-# Local development — uses Claude Code CLI or stubs
-demo:
-  mode: true
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+  api-docs:
+    path: /v3/api-docs

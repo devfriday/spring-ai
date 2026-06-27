@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "spring-ai-mcp": {
+      "type": "sse",
+      "url": "http://localhost:8080/sse"
+    },
+    "postman": {
+      "command": "npx",
+      "args": ["-y", "@postman/mcp-server"],
+      "env": {
+        "POSTMAN_API_KEY": "your-postman-api-key-here"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp"]
+    },
+    "chrome": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-chrome"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "your-github-pat-here"
+      }
+    }
+  }
+}

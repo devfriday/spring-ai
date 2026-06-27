@@ -5,8 +5,13 @@ target/
 
 ### IDE ###
 .idea/
+!.idea/runConfigurations/
+!.idea/misc.xml
+!.idea/modules.xml
+!.idea/vcs.xml
+!.idea/spring-ai.iml
+!.idea/.gitignore
 *.iws
-*.iml
 *.ipr
 .vscode/
 *.swp
@@ -22,3 +27,22 @@ Thumbs.db
 ### Env ###
 .env
 *.env.local
+.env.*.local
+
+### MCP & Local Config ###
+.mcp.json
+.mcp.json.local
+.claude/settings.json
+.claude/settings.local.json
+
+### Build & Logs ###
+*.log
+*.pid
+server.log
+server.pid
+
+### Local Tools ###
+.playwright-mcp/
+.specify/
+.claude/skills/
+docs/
